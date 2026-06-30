@@ -1,0 +1,237 @@
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+background:#0b1220;
+color:white;
+}
+
+nav{
+display:flex;
+justify-content:space-between;
+align-items:center;
+padding:20px 8%;
+background:#09111f;
+}
+
+nav ul{
+display:flex;
+list-style:none;
+gap:20px;
+}
+
+nav a{
+color:white;
+text-decoration:none;
+transition:.3s;
+}
+
+nav a:hover{
+color:#00aaff;
+}
+
+.hero{
+    gap: 50px;
+height:80vh;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+background:linear-gradient(
+135deg,
+#0b1220,
+#001f3f,
+#0077ff
+);
+}
+
+.hero-img img{
+    width: 300px;
+    height: 300px;
+    border-radius: 50%;
+    object-fit: cover;
+    border: 5px solid #00aaff;
+}
+
+.SegundaImagem{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+    margin-top: 30px;
+}
+
+.SegundaImagem img{
+    width: 100%;
+    height: 400px;
+    border-radius: 15px;
+    object-fit: cover;
+    border: 5px solid #00aaff;
+    margin-top: 30px;
+    transition: 0.4s;
+}
+
+.SegundaImagem img:hover{
+    transform: scale(1.03);
+    box-shadow: 0 0 20px #00aaff;
+}
+
+.hero h2{
+font-size:3rem;
+margin-bottom:20px;
+}
+
+.hero p{
+max-width:700px;
+margin:auto;
+font-size:1.2rem;
+}
+
+.btn{
+display:inline-block;
+margin-top:20px;
+padding:12px 25px;
+background:#00aaff;
+color:white;
+border-radius:10px;
+text-decoration:none;
+}
+
+.cards-grid{
+display:grid;
+grid-template-columns:
+repeat(auto-fit,minmax(250px,1fr));
+gap:25px;
+padding:60px;
+}
+
+.card{
+background:#111827;
+padding:30px;
+border-radius:15px;
+transition:.4s;
+border:1px solid #1e3a5f;
+overflow:hidden;
+}
+
+.card img{
+    width: 100%;
+    height: 200px;
+    object-fit: cover;
+    transition: 0.5s;
+}
+.card:hover{
+transform:translateY(-10px);
+box-shadow:0 0 20px #00aaff;
+transform: scale(1.05);
+}
+
+.pagina{
+padding:80px;
+}
+
+footer{
+text-align:center;
+padding:25px;
+background:#09111f;
+}
+
+.SobreMim{
+    color:aliceblue;
+}
+
+.Conheca:hover{
+    color: #06e4d9;
+}
+
+.cards-sobre{
+    display:grid;
+    grid-template-columns:repeat(2, 1fr);
+    gap:20px;
+    margin-top:35px;
+}
+
+.info-card{
+    background:#111827;
+    border:1px solid #1e3a5f;
+    border-radius:15px;
+    padding:20px;
+    transition:0.4s;
+}
+
+.info-card:hover{
+    transform:translateY(-8px);
+    box-shadow:0 0 20px #00aaff;
+}
+
+.info-card h3{
+    color:#00aaff;
+    margin-bottom:10px;
+}
+
+.info-card p{
+    color:white;
+    line-height:1.5;
+}
+
+.sobre-texto{
+    max-width: 900px;
+    line-height: 1.8;
+    text-align: justify;
+    margin-bottom: 35px;
+}
+
+.sobre-texto p{
+    margin-bottom: 18px;
+    color: #d9d9d9;
+    font-size: 17px;
+}
+
+.sobre-texto strong{
+    color: #00aaff;
+}
+
+.sobre-texto h2{
+    font-size: 38px;
+    margin-bottom: 25px;
+    color: white;
+}
+
+.contato{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:40px;
+    padding:60px;
+}
+
+.info-contato{
+
+    background:#111827;
+
+    padding:35px;
+
+    border-radius:15px;
+
+    border:1px solid #1e3a5f;
+
+}
+
+.info-contato h2{
+
+    color:#00aaff;
+
+    margin-bottom:20px;
+
+}
+
+.info-contato p{
+
+    margin-bottom:20px;
+
+    line-height:1.8;
+
+}
+
